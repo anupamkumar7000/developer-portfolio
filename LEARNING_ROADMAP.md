@@ -17,7 +17,7 @@
 # K.R. Mangalam University
 # B.Tech CSE – Six Semester Learning Roadmap
 
-**Student Name:** Himanshu Sahu  
+**Student Name:**Anupam kumar
 **University:** K.R. Mangalam University, Gurugram  
 **Course:** B.Tech Computer Science Engineering  
 **Graduation Year:** 2028  
